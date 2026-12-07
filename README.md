@@ -1,7 +1,7 @@
 # Travel insurance eligibility
 
-[![tests](https://github.com/afnanamirruddin/python-travel-insurance-eligibility/actions/workflows/tests.yml/badge.svg)](https://github.com/afnanamirruddin/python-travel-insurance-eligibility/actions/workflows/tests.yml)
-[![Open travel_insurance_eligibility.ipynb in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/afnanamirruddin/python-travel-insurance-eligibility/blob/main/travel_insurance_eligibility.ipynb)
+[![tests](https://github.com/byafnan/python-travel-insurance-eligibility/actions/workflows/tests.yml/badge.svg)](https://github.com/byafnan/python-travel-insurance-eligibility/actions/workflows/tests.yml)
+[![Open travel_insurance_eligibility.ipynb in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/byafnan/python-travel-insurance-eligibility/blob/main/travel_insurance_eligibility.ipynb)
 
 A console program for a travel insurer's front desk. For each traveller it reads a name and an age, picks the insurance package, and for travellers aged 36 to 60 asks about the destination to show the free benefit. It handles any number of travellers and stops when the name is `quit`.
 
